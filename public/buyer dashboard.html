@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Buy affordable electronics, fashion, and more on Marketly. Trusted multi-vendor marketplace.">
+  <!--title>Buyer Dashboard</title -->
+  <title>Buy Cheap Electronics | Solix</title>
+
+  <meta name="description" content="Buy Cheap Electronics securely on Solix marketplace.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/footer.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header>
+    <h2 id="welcome"></h2>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <input type="text" id="searchInput" placeholder="Search products..." />
+<button id="searchBtn">Search</button>
+<br><br>
+
+<button onclick="window.location.href='order.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">My Orders</button>
+    <button onclick="window.location.href='cart.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">View Cart</button>
+
+    <button onclick="window.location.href='messages.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">
+      View Messages
+    </button>
+
+<h2>Browse Products</h2>
+
+<select id="categoryFilter">
+  <option value="all">All</option>
+  <option value="fashion">Fashion</option>
+  <option value="electronics">Electronics</option>
+  <option value="food">Food</option>
+  <option value="home">Home</option>
+  <option value="cosmetics">Cosmetics</option>
+  <option value="plants">Plants</option>
+</select>
+  
+<div id="productList"></div>
+
+<div id="imageGallery"></div>
+
+  <main>
+    <section class="products-section">
+      <h1></h1>
+      <div id="productList" class="product-grid"></div>
+    </section>
+
+    <div id="productDetailModal" class="modal" style="display:none;">
+      <div class="modal-content" style="max-width:500px; margin: 50px auto; background:#2294c9; padding:20px; border-radius:8px; position:relative;">
+        <span id="closeModal" style="position:absolute; top:10px; right:15px; cursor:pointer; font-size:20px;">&times;</span>
+        
+        <img id="detailImage" src="" alt="Product Image" style="width:100%; max-height:300px; object-fit:cover; margin-bottom:15px;">
+        
+        <h2 id="detailName"></h2>
+        <p id="detailDesc"></p>
+        <p><strong>Price: </strong>$<span id="detailPrice"></span></p>
+        
+        <label for="detailQuantity">Quantity:</label>
+        <input type="number" id="detailQuantity" value="1" min="1" style="width:60px; margin-bottom:15px;">
+
+        <button id="addToCartBtn">Add to Cart</button>
+      </div>
+    </div>
+<!--PAYMENT FUNCTION-->
+    <div id="checkoutModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6);">
+
+      <div style="background:white; width:400px; margin:100px auto; padding:20px; border-radius:10px;">
+    
+        <h2>Complete Payment</h2>
+    
+        <div id="card-element"></div>
+    
+        <button id="payBtn">
+          Pay Now
+        </button>
+    
+        <p id="payment-message"></p>
+    
+        <button id="closeCheckout">
+          Cancel
+        </button>
+    
+      </div>
+    
+    </div>
+  
+<script type="module" src="../js/app.js"></script>
+<link rel="stylesheet" href="../css/buyer dashboard.css?v=2" />
+<script src="https://js.stripe.com/v3/"></script>
+
+<footer class="site-footer">
+
+  <div class="footer-links">
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="seller-agreement.html">Seller Agreement</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <p>&copy; 2026 Solora. All Rights Reserved.</p>
+
+</footer>
+</body>
+</html>

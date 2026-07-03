@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<h1>Admin Control Panel</h1>
+<button id="logoutBtn">Logout</button>
+
+<h2>All Users</h2>
+<!--<ul id="userList"></ul>-->
+<table id="userList">
+
+  <thead>
+    <tr>
+      <th>Number Users</th>
+      <th>Email</th>
+      <th>Role</th>
+      <th>Date Created</th>
+      <th>Last Login</th>
+      <th>Status</th>
+      <th>Ban/Unban</th>
+      <th>Ban Status</th>
+      <th>Ban Reason</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Users will be loaded here -->
+  </tbody>
+</table>
+
+<h2>All Products</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Count</th>
+      <th>Image</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Seller</th>
+      <th>Action</th>
+      <th>Uploaded At</th>
+    </tr>
+  </thead>
+  <tbody id="productList"></tbody>
+</table>
+
+<h2>All Orders</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>Buyer</th>
+      <th>Seller</th>
+      <th>Purchased At</th>
+      <th>Status</th>
+      <th>Shipped At</th>
+      <th>Delivered At</th>
+      <th>Delivery Time</th>
+    </tr>
+  </thead>
+  <tbody id="allOrders"></tbody>
+</table>
+
+<script type="module" src="../js/admin.js"></script>
+</body>
+</html>

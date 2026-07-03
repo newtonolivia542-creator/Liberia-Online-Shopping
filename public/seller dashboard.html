@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Olivia Store | Solora</title>
+
+  <meta name="description" content="Shop products from Olivia Store on Solora marketplace.">
+  
+  <link rel="stylesheet" href="../css/seller dashboard.css" />
+  <link rel="stylesheet" href="../css/footer.css">
+</head>
+<body>
+
+  <h1>Seller Dashboard</h1>
+  <nav> 
+    <button id="logoutBtn" style="background-color: hwb(0 30% 8%); color: white; padding: 10px 20px; border: none; cursor: pointer;">Logout</button>
+  </nav>
+
+
+<h2 id="currentStoreName"></h2>
+<p id="currentStoreDescription"></p>
+
+  <button onclick="window.location.href='seller-upload.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">Upload Products</button>
+    <button onclick="window.location.href='seller-messages.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">View Messages</button>
+
+    <button onclick="window.location.href='seller-orders.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">
+      View Orders
+    </button>
+    <button onclick="window.location.href='seller-history.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">View History</button>
+
+    <button onclick="window.location.href='seller-profile.html'" style="color:white; background-color: hwb(188 17% 11%); padding: 8px 14px; border:none; cursor:hover; border-radius: 6px;">
+      Edit Store Profile
+    </button>
+
+
+
+  <section id="my-listings">
+    <h3>Your Active Listings</h3>
+    <div id="sellerProducts"></div>
+  </section>
+
+<script type="module" src="../js/app.js"></script>
+
+<footer class="site-footer">
+
+  <div class="footer-links">
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="seller-agreement.html">Seller Agreement</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <p>&copy; 2026 Solora. All Rights Reserved.</p>
+
+</footer>
+</body>
+</html>
